@@ -1,2 +1,25 @@
 # digital-marketplace-playbook
-A practical guide to digital marketplace strategy and execution. Focused on operating models, distribution systems, partner ecosystems, and customer journey optimization.
+
+A concise overview of key success factors in building and scaling digital marketplaces.
+
+---
+
+## Content
+
+- Operating models (SAFe vs. traditional approaches)  
+- Multichannel distribution in platform environments  
+- Partner integrations & system landscapes  
+- Customer journey design  
+- KPIs and performance measurement  
+
+---
+
+## Goal
+
+This playbook outlines how digital platforms can be strategically built and successfully operated.
+
+---
+
+## Status
+
+Work in progress
